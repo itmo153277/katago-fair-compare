@@ -28,8 +28,8 @@ apt-get -y -qq install --no-install-recommends \
 export PYENV_ROOT=/opt/pyenv
 git clone -q https://github.com/pyenv/pyenv.git $PYENV_ROOT --depth 1
 export PATH=$PATH:$PYENV_ROOT/bin:$PYENV_ROOT/shims
-pyenv install 3.14
-pyenv global 3.14
+pyenv install 3.15
+pyenv global 3.15
 
 export LINUXDEPLOY_ROOT=/opt/linuxdeploy
 mkdir -p $LINUXDEPLOY_ROOT/bin
